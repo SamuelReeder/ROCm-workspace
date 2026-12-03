@@ -21,6 +21,11 @@ Repository names and worktrees are discovered from the filesystem; do not add pr
 - Use this workspace for source checkout discovery and local file operations only.
 - Do not rely on workspace-owned SSH wrappers or remote-execution scripts. Follow the deployment-provided routing instructions for remote or specialized-runtime execution and verification.
 
+## hipDNN Review
+
+- Use `reviews/hipdnn-knowledge/` under this workspace root as the durable `hipdnn-deep-review` knowledge directory. Resolve it to an absolute path. An explicit `knowledge:<dir>` takes precedence.
+- If `gh skill` is unavailable, refresh the `rocm-pr-quality` base from `ROCm/TheRock` `main` through the local `repos/therock/` clone. Read the skill from the fetched commit. Use the installed base if the fetch fails.
+
 ## Workflow Principles
 
 1. Plan first for non-trivial tasks.
