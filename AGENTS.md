@@ -25,6 +25,8 @@ Repository names and worktrees are discovered from the filesystem; do not add pr
 
 - Use `reviews/hipdnn-knowledge/` under this workspace root as the durable `hipdnn-deep-review` knowledge directory. Resolve it to an absolute path. An explicit `knowledge:<dir>` takes precedence.
 - If `gh skill` is unavailable, refresh the `rocm-pr-quality` base from `ROCm/TheRock` `main` through the local `repos/therock/` clone. Read the skill from the fetched commit. Use the installed base if the fetch fails.
+- Store packaged PR records and shared hipDNN articles in `repos/rocm-hipdnn-knowledge/` (`git@github-amdeng:AMD-ROCm-Internal/rocm-hipdnn-knowledge.git`).
+- Summarize `hipdnn-deep-review` outcomes in the PR description (`## Testing Summary` and `## Testing Checklist`). Do not link internal `AMD-ROCm-Internal/rocm-hipdnn-knowledge` URLs or local `$EVIDENCE` paths in public `ROCm/*` PR descriptions. Share packaged PR records internally (Teams or Jira).
 
 ## GPU Access
 
